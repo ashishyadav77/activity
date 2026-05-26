@@ -1,0 +1,7 @@
+1) Tracks changes – Keeps record of modifications made in files or code.
+2) Version control – Allows users to manage different versions of a project.
+3) Team collaboration – Multiple developers can work on the same project.
+4) Backup and recovery – Previous versions can be restored if errors occur.
+5) Branching and merging – Helps create separate branches and combine changes later.
+6) Project management – Organizes and manages software development efficiently.
+7) Code sharing – Makes it easier to share code using platforms like GitHub.
